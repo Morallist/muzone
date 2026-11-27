@@ -140,9 +140,46 @@ export const useAudio = () => {
       }
     };
 
+    const syncMediaSessionNow = () => {
+      if (!('mediaSession' in navigator)) return;
+      const activeTrack = usePlayerStore.getState().currentTrack;
+      if (!activeTrack) return;
+
+      const defaultLogoPath = `${(import.meta as any).env?.BASE_URL || './'}logo.png`;
+      let artworkSrc = defaultLogoPath;
+      if (activeTrack.coverUrl && !activeTrack.coverUrl.startsWith('data:')) {
+        try {
+          artworkSrc = new URL(activeTrack.coverUrl, window.location.href).href;
+        } catch {
+          artworkSrc = activeTrack.coverUrl;
+        }
+      } else {
+        try {
+          artworkSrc = new URL(defaultLogoPath, window.location.href).href;
+        } catch {}
+      }
+
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: activeTrack.title || 'MuzOne',
+          artist: activeTrack.artist || 'Неизвестный исполнитель',
+          album: activeTrack.album || 'MuzOne: Без цензуры',
+          artwork: [
+            { src: artworkSrc, sizes: '96x96', type: 'image/png' },
+            { src: artworkSrc, sizes: '128x128', type: 'image/png' },
+            { src: artworkSrc, sizes: '192x192', type: 'image/png' },
+            { src: artworkSrc, sizes: '256x256', type: 'image/png' },
+            { src: artworkSrc, sizes: '512x512', type: 'image/png' },
+          ],
+        });
+      } catch {}
+    };
+
     const handleLoadedMetadata = () => {
-      setDuration(audio.duration || 0);
-      updatePositionState(audio.currentTime, audio.duration || 0);
+      const dur = audio.duration && Number.isFinite(audio.duration) ? audio.duration : usePlayerStore.getState().currentTrack?.duration || 180;
+      setDuration(dur);
+      syncMediaSessionNow();
+      updatePositionState(audio.currentTime, dur);
       if (pendingSeekRef.current !== null && pendingSeekRef.current > 0) {
         try {
           audio.currentTime = pendingSeekRef.current;
@@ -313,16 +350,20 @@ export const useAudio = () => {
     };
 
     const handlePlay = () => {
-      // При запуске воспроизведения (включая Lock Screen и наушники)
+      // При запуске воспроизведения (включая Lock Screen, Apple Watch и наушники)
       isExplicitUserPauseRef.current = false;
       wasInterruptedByCallRef.current = false;
-      const { isPlaying } = usePlayerStore.getState();
+      const { isPlaying, currentTrack: activeTrk } = usePlayerStore.getState();
       if (!isPlaying) {
         usePlayerStore.setState({ isPlaying: true });
       }
+      syncMediaSessionNow();
       if ('mediaSession' in navigator) {
         navigator.mediaSession.playbackState = 'playing';
       }
+      const dur =
+        audio.duration && Number.isFinite(audio.duration) ? audio.duration : activeTrk?.duration || 180;
+      updatePositionState(audio.currentTime || 0, dur);
     };
 
     const handlePause = () => {
@@ -331,7 +372,7 @@ export const useAudio = () => {
 
       const { isPlaying } = usePlayerStore.getState();
 
-      // Если пауза была вызвана осознанным действием пользователя (в интерфейсе или на гарнитуре/шторке)
+      // Если пауза была вызвана осознанным действием пользователя (в интерфейсе, на Lock Screen, Apple Watch или гарнитуре)
       if (isExplicitUserPauseRef.current) {
         wasInterruptedByCallRef.current = false;
         if (isPlaying) {
@@ -343,17 +384,31 @@ export const useAudio = () => {
         return;
       }
 
-      // Если пользователь НЕ нажимал паузу, но плеер встал на паузу — это внешнее прерывание ОС
-      // (входящий сотовый звонок GSM, звонок в Telegram/WhatsApp, Siri или потеря Audio Focus).
-      // ВАРИАНТ А: Музыка немедленно затихает и НЕ мешает звонку/гудкам.
-      // Запоминаем факт прерывания звонком для автоматического возобновления после его окончания:
+      // КРИТИЧЕСКИ ВАЖНО ДЛЯ iPHONE (Lock Screen & Apple Watch):
+      // При сворачивании приложения или блокировке экрана iOS WebKit может кратковременно прислать событие pause.
+      // Пробуем мгновенно продолжить воспроизведение в фоне:
+      // - Если пользователь просто свернул приложение / заблокировал экран: audio.play() УСПЕШНО продолжится, и панель на заблокированном экране и Apple Watch останется активной!
+      // - Если это реальный входящий звонок (GSM / Telegram / FaceTime): iOS заблокирует AVAudioSession, audio.play() вернет отказ (catch), и плеер тихо встанет на паузу на время звонка!
       if (isPlaying) {
-        console.log('[useAudio] Playback interrupted by phone call or OS audio focus. Pausing silently.');
-        wasInterruptedByCallRef.current = true;
-        usePlayerStore.setState({ isPlaying: false });
-        if ('mediaSession' in navigator) {
-          navigator.mediaSession.playbackState = 'paused';
-        }
+        setTimeout(() => {
+          if (isExplicitUserPauseRef.current || isChangingTrackRef.current) return;
+          const p = audio.play();
+          if (p !== undefined) {
+            p.then(() => {
+              syncMediaSessionNow();
+              if ('mediaSession' in navigator) {
+                navigator.mediaSession.playbackState = 'playing';
+              }
+            }).catch(() => {
+              console.log('[useAudio] Playback interrupted by incoming call or OS audio lock. Pausing until return.');
+              wasInterruptedByCallRef.current = true;
+              usePlayerStore.setState({ isPlaying: false });
+              if ('mediaSession' in navigator) {
+                navigator.mediaSession.playbackState = 'paused';
+              }
+            });
+          }
+        }, 60);
       }
     };
 
@@ -362,8 +417,7 @@ export const useAudio = () => {
         audioEngine.resume();
       }
 
-      // ВАРИАНТ А: Если трек играл и был прерван входящим звонком — возобновляем с того же места
-      // как только звонок завершен и пользователь вернулся к приложению
+      // Если трек играл и был прерван входящим звонком — возобновляем с того же места после завершения звонка
       if (wasInterruptedByCallRef.current) {
         console.log('[useAudio] Resuming playback after phone call interruption');
         wasInterruptedByCallRef.current = false;
@@ -375,6 +429,7 @@ export const useAudio = () => {
             playPromise.catch((err) => console.log('[useAudio] Auto-resume after call error:', err));
           }
         }
+        syncMediaSessionNow();
         if ('mediaSession' in navigator) {
           navigator.mediaSession.playbackState = 'playing';
         }
@@ -391,8 +446,22 @@ export const useAudio = () => {
     const handleVisibilityChange = () => {
       if (document.visibilityState === 'visible') {
         handleResumeFromInterruption();
+      } else if (document.visibilityState === 'hidden') {
+        // При сворачивании приложения на iPhone принудительно обновляем MediaSession для экрана блокировки и Apple Watch
+        const { isPlaying, currentTrack: activeTrk } = usePlayerStore.getState();
+        if (isPlaying && !isExplicitUserPauseRef.current) {
+          syncMediaSessionNow();
+          if ('mediaSession' in navigator) {
+            navigator.mediaSession.playbackState = 'playing';
+          }
+          const dur =
+            audio.duration && Number.isFinite(audio.duration) ? audio.duration : activeTrk?.duration || 180;
+          updatePositionState(audio.currentTime || 0, dur);
+          if (audio.paused && !audio.ended) {
+            audio.play().catch(() => {});
+          }
+        }
       }
-      // При hidden больше НЕ вызываем форсированный audio.play(), чтобы не перебивать входящие вызовы
     };
 
     const handleWindowFocus = () => {
@@ -420,6 +489,7 @@ export const useAudio = () => {
     };
 
     audio.addEventListener('play', handlePlay);
+    audio.addEventListener('playing', handlePlay);
     audio.addEventListener('pause', handlePause);
     audio.addEventListener('timeupdate', handleTimeUpdate);
     audio.addEventListener('loadedmetadata', handleLoadedMetadata);
@@ -435,6 +505,7 @@ export const useAudio = () => {
 
     return () => {
       audio.removeEventListener('play', handlePlay);
+      audio.removeEventListener('playing', handlePlay);
       audio.removeEventListener('pause', handlePause);
       audio.removeEventListener('timeupdate', handleTimeUpdate);
       audio.removeEventListener('loadedmetadata', handleLoadedMetadata);
@@ -461,6 +532,58 @@ export const useAudio = () => {
 
     if (currentTrackIdRef.current !== currentTrack.id) {
       currentTrackIdRef.current = currentTrack.id;
+
+      const isOffline = usePlayerStore.getState().isOfflineSaved(currentTrack.id);
+      const syncStreamUrl = resolveStreamUrl(currentTrack.audioUrl, currentTrack);
+      const isDirectlyPlayableSync =
+        !isOffline &&
+        Boolean(syncStreamUrl) &&
+        (syncStreamUrl.startsWith('http://') ||
+          syncStreamUrl.startsWith('https://') ||
+          syncStreamUrl.startsWith('/api/stream'));
+
+      // КРИТИЧЕСКИ ВАЖНО ДЛЯ iPHONE (Lock Screen & Apple Watch):
+      // Если ссылка на аудиопоток уже готова, запускаем audio.src и audio.play() СИНХРОННО в том же тике!
+      // Это гарантирует регистрацию аппаратной сессии AVAudioSessionCategoryPlayback в iOS и появление пульта на заблокированном экране и Apple Watch.
+      if (isDirectlyPlayableSync) {
+        isChangingTrackRef.current = true;
+        wasInterruptedByCallRef.current = false;
+        isExplicitUserPauseRef.current = false;
+
+        audio.src = syncStreamUrl;
+        const currentRate = usePlayerStore.getState().playbackRate || 1.0;
+        audio.playbackRate = currentRate;
+        (audio as any).preservesPitch = currentRate === 1.0;
+        (audio as any).mozPreservesPitch = currentRate === 1.0;
+        (audio as any).webkitPreservesPitch = currentRate === 1.0;
+
+        if (pendingSeekRef.current !== null && pendingSeekRef.current > 0) {
+          try {
+            audio.currentTime = pendingSeekRef.current;
+          } catch {}
+          pendingSeekRef.current = null;
+        } else {
+          try {
+            audio.currentTime = 0;
+          } catch {}
+        }
+
+        if (usePlayerStore.getState().isPlaying) {
+          const playPromise = audio.play();
+          if (playPromise !== undefined) {
+            playPromise.catch((err) => console.log('Autoplay blocked or stream error:', err));
+          }
+          if (lastReportedPlayIdRef.current !== currentTrack.id) {
+            lastReportedPlayIdRef.current = currentTrack.id;
+            telemetry.trackPlay(currentTrack);
+          }
+        }
+
+        setTimeout(() => {
+          isChangingTrackRef.current = false;
+        }, 500);
+        return;
+      }
 
       const prepareAndPlay = async () => {
         isChangingTrackRef.current = true;
@@ -629,10 +752,10 @@ export const useAudio = () => {
   useEffect(() => {
     if (!('mediaSession' in navigator) || !currentTrack) return;
 
-    // На iOS Safari обязательно нужен абсолютный URL для обложки в MediaMetadata
+      // На iOS Safari обязательно нужен абсолютный URL для обложки в MediaMetadata (не data:image/svg+xml)
     const defaultLogoPath = `${(import.meta as any).env?.BASE_URL || './'}logo.png`;
     let artworkSrc = defaultLogoPath;
-    if (currentTrack.coverUrl) {
+    if (currentTrack.coverUrl && !currentTrack.coverUrl.startsWith('data:')) {
       try {
         artworkSrc = new URL(currentTrack.coverUrl, window.location.href).href;
       } catch {
@@ -650,11 +773,11 @@ export const useAudio = () => {
         artist: currentTrack.artist || 'Неизвестный исполнитель',
         album: currentTrack.album || 'MuzOne: Без цензуры',
         artwork: [
-          { src: artworkSrc, sizes: '96x96' },
-          { src: artworkSrc, sizes: '128x128' },
-          { src: artworkSrc, sizes: '192x192' },
-          { src: artworkSrc, sizes: '256x256' },
-          { src: artworkSrc, sizes: '512x512' },
+          { src: artworkSrc, sizes: '96x96', type: 'image/png' },
+          { src: artworkSrc, sizes: '128x128', type: 'image/png' },
+          { src: artworkSrc, sizes: '192x192', type: 'image/png' },
+          { src: artworkSrc, sizes: '256x256', type: 'image/png' },
+          { src: artworkSrc, sizes: '512x512', type: 'image/png' },
         ],
       });
     } catch (e) {

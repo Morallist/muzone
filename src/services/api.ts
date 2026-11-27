@@ -23,6 +23,11 @@ const ZAYCEV_HEADERS = {
   Referer: 'https://zaycev.net/',
 };
 
+export function isCloudflarePagesHost(): boolean {
+  if (typeof window === 'undefined') return false;
+  return window.location.hostname.endsWith('.pages.dev');
+}
+
 export function getYandexProxyUrl(): string {
   try {
     const custom = localStorage.getItem(PROXY_STORAGE_KEY);
@@ -98,6 +103,10 @@ function writeCache<T>(key: string, data: T): void {
  */
 export function normalizeDirectAudioUrl(audioUrl?: string): string {
   if (!audioUrl || typeof audioUrl !== 'string') return '';
+  // На хосте с собственными функциями (/api/stream) оставляем стрим-прокси как есть
+  if (isCloudflarePagesHost() && audioUrl.startsWith('/api/stream')) {
+    return audioUrl;
+  }
   if (audioUrl.startsWith('http://') || audioUrl.startsWith('https://') || audioUrl.startsWith('blob:')) {
     return audioUrl;
   }
@@ -215,6 +224,9 @@ export async function resolveDirectStreamUrl(
  * Если прокси не задан — выполняет операцию автономно в localStorage без ошибок и без запросов к Cloudflare!
  */
 export const apiFetch = async (path: string, init?: RequestInit): Promise<Response> => {
+  if (isCloudflarePagesHost()) {
+    return fetch(path, init);
+  }
   const proxyUrl = getYandexProxyUrl();
 
   let bodyObj: any = {};
@@ -488,6 +500,21 @@ export const api = {
       }
     }
 
+    if (isCloudflarePagesHost()) {
+      try {
+        const refreshParam = forceRefresh ? `&refresh=${Date.now()}` : '';
+        const res = await fetch(`/api/search?chart=true${refreshParam}`);
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data.tracks) && data.tracks.length > 0) {
+            const valid = filterValidFullTracks(data.tracks);
+            writeCache(cacheKey, valid);
+            return valid;
+          }
+        }
+      } catch {}
+    }
+
     // 1. Android APK: прямой запрос с устройства через CapacitorHttp
     if (Capacitor.isNativePlatform()) {
       const seeds = ['MACAN', 'Miyagi', 'ANNA ASTI', 'Баста', 'Xassa', 'Гио Пика']
@@ -542,6 +569,20 @@ export const api = {
       return filterValidFullTracks(cached);
     }
 
+    if (isCloudflarePagesHost()) {
+      try {
+        const res = await fetch(`/api/search?genre=${encodeURIComponent(g)}`);
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data.tracks) && data.tracks.length > 0) {
+            const valid = filterValidFullTracks(data.tracks);
+            writeCache(cacheKey, valid);
+            return valid;
+          }
+        }
+      } catch {}
+    }
+
     if (Capacitor.isNativePlatform()) {
       const nativeRes = await searchZaycevNative(g);
       if (nativeRes.length > 0) {
@@ -584,6 +625,20 @@ export const api = {
     const cached = readCache<Track[]>(cacheKey);
     if (cached && cached.length > 0) {
       return filterValidFullTracks(cached);
+    }
+
+    if (isCloudflarePagesHost()) {
+      try {
+        const res = await fetch(`/api/search?q=${encodeURIComponent(q)}`);
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data.tracks) && data.tracks.length > 0) {
+            const valid = filterValidFullTracks(data.tracks);
+            writeCache(cacheKey, valid);
+            return valid;
+          }
+        }
+      } catch {}
     }
 
     // 1. Android APK: прямой запрос к zaycev.net через CapacitorHttp
