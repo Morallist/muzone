@@ -1,0 +1,7 @@
+Created At: 2026-11-06T11:13:44+07:00
+Completed At: 2026-11-06T11:13:45+07:00
+
+The command exited with code 0.
+Output:
+Response: {"ok":true,"updated":true,"tracks":[{"id":"sc_386896862_2","title":"E11MUSIC - Kippage - Arriba","artist":"E11MUSIC","duration":207,"audioUrl":"/api/stream?streamUrl=https%3A%2F%2Fapi-v2.soundcloud.com%2Fmedia%2Fsoundcloud%3Atracks%3A386896862%2F9629f657-0c6c-43d7-9d9b-7def907fcaed%2Fstream%2Fhls%3F
+

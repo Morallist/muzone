@@ -1,0 +1,9 @@
+{
+  "name": "muzone-yandex-proxy",
+  "version": "1.0.0",
+  "description": "CORS-прокси Zaycev.net и облачная синхронизация профилей MuzOne для Yandex Cloud Functions (Node.js 18/20)",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

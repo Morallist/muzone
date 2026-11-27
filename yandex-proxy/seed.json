@@ -1,0 +1,956 @@
+{
+  "ok": true,
+  "profile": {
+    "userId": "6745727305",
+    "user": {
+      "id": 6745727305,
+      "firstName": "-",
+      "lastName": "",
+      "username": ""
+    },
+    "tracks": [
+      {
+        "id": "hitmoz_79391983",
+        "title": "Сумерки",
+        "artist": "Bahh Tee",
+        "duration": 219,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20250811/Bahh_Tee_-_Sumerki_79391983.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/c10/8ed/302507.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_70216573",
+        "title": "Револьвер",
+        "artist": "Rompasso, RSAC",
+        "duration": 167,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20200711/Rompasso_RSAC_-_Revolver_70216573.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/258/1cc/615083.jpg?v=2",
+        "isLiked": true
+      },
+      {
+        "id": "zaycev_25020888",
+        "title": "Айбала (DJ Tarantino, DJ Dyxanin Remix)",
+        "artist": "Ramil', Ханза",
+        "duration": 236,
+        "audioUrl": "zaycev://d038dc6e8f75470a?id=25020888&q=",
+        "coverUrl": "https://cdnimg.zaycev.net/commonImage/album/379166/947_square100.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_80754527",
+        "title": "Забывай",
+        "artist": "Адимайк, Vikta, Berezhnyi",
+        "duration": 165,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20260201/Adimajjk_Vikta_Berezhnyi_-_Zabyvajj_80754527.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/59c/d7a/1536342.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_838326709_21",
+        "title": "The Limba & Andro - Х. О.(karmv rmx)",
+        "artist": "karmv music",
+        "duration": 141,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:838326709/493390f7-4e56-4629-a093-0267115c1ff4/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-UQZsJIoWBxKyWbZE-Lg8Zog-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_73176546",
+        "title": "Это рэп всё",
+        "artist": "ChipaChip, Vnuk",
+        "duration": 181,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20210929/ChipaChip_Vnuk_-_JEto_rjep_vsjo_73176546.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/eae/59b/687195.jpg?v=2",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_74049997",
+        "title": "MP3",
+        "artist": "Ramil', MACAN",
+        "duration": 148,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20220415/Ramil_MACAN_-_MP3_74049997.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/5a4/6f9/718606.jpg?v=2",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_73003803",
+        "title": "Туман",
+        "artist": "RAIKAHO",
+        "duration": 199,
+        "audioUrl": "https://rus.hitmotop.com/get/music/20210617/RAIKAHO_-_Tuman_73003803.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/939/648/667111.jpg?v=2",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_80319917",
+        "title": "Капитан",
+        "artist": "Xassa",
+        "duration": 203,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20251126/Xassa_-_Kapitan_80319917.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/1db/7c0/465147.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_67497833",
+        "title": "Молодой",
+        "artist": "Ivan Valeev",
+        "duration": 242,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20191203/Ivan_Valeev_-_Molodojj_67497833.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/f20/416/587528.jpg?v=2",
+        "isLiked": true
+      },
+      {
+        "id": "zaycev_24878610",
+        "title": "Novella",
+        "artist": "IVAN VALEEV",
+        "duration": 210,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20180409/Ivan_Valeev_-_Novella_55188276.mp3",
+        "coverUrl": "https://cdnimg.zaycev.net/commonImage/album/track/115036/square100.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_48686954",
+        "title": "Звучат выстрелы",
+        "artist": "Kavabanga & Depo & Kolibri",
+        "duration": 265,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20170918/Kavabanga_Depo_Kolibri_-_Zvuchat_vystrely_48686954.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/0d5/7b9/72336.jpg?v=2",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_79668602",
+        "title": "In Da Club (Whethan Remix)",
+        "artist": "50 Cent",
+        "album": "Hitmo Music",
+        "duration": 155,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20250905/50_Cent_-_In_Da_Club_Whethan_Remix_79668602.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/static/images/no-cover-150.jpg",
+        "isLiked": true,
+        "_score": 33
+      },
+      {
+        "id": "zaycev_25001153",
+        "title": "Пробежка",
+        "artist": "Xassa",
+        "album": "Zaycev Music",
+        "duration": 173,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20240427/Xassa_-_Probezhka_77759114.mp3",
+        "coverUrl": "https://cdnimg.zaycev.net/commonImage/album/354389/394_square100.jpg",
+        "isLiked": true,
+        "_score": 3
+      },
+      {
+        "id": "hitmoz_70109410",
+        "title": "Приезжай",
+        "artist": "M()eSTRo",
+        "album": "Hitmo Music",
+        "duration": 185,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20200701/MeSTRo_-_Priezzhajj_70109410.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/eed/ad0/613916.jpg?v=2",
+        "isLiked": true,
+        "_score": 3
+      },
+      {
+        "id": "hitmoz_81425932",
+        "title": "Гадина",
+        "artist": "ChipaChip",
+        "album": "Hitmo Music",
+        "duration": 182,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20260507/ChipaChip_-_Gadina_81425932.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/762/af5/1717949.jpg",
+        "isLiked": true,
+        "_score": 61
+      },
+      {
+        "id": "sc_386896862_2",
+        "title": "E11MUSIC - Kippage - Arriba",
+        "artist": "E11MUSIC",
+        "duration": 207,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:386896862/9629f657-0c6c-43d7-9d9b-7def907fcaed/stream/hls?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-000288567314-ffn5t0-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_1937712302_9",
+        "title": "✵BLATNOY OKRUG✵ Гио Пика - О��ечество казённое - slowed + reverb",
+        "artist": "ℳ⚜️",
+        "duration": 175,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1937712302/fb2e1394-5ecb-42b3-88b4-d78f9ad2ddff/stream/hls?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-eGNmCNzTGR9Iyhhr-adGdow-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_2086500600_32",
+        "title": "KVPV - Money (bass boosted)",
+        "artist": "Brodyaga",
+        "duration": 175,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2086500600/d610da37-ec13-46e1-af77-49ea08a4f535/stream/hls?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-SXdW2F8U67zTE5WW-zhs53A-large.png",
+        "isLiked": true
+      },
+      {
+        "id": "sc_2383824633_1",
+        "title": "Metro Pro - Денди ( Mix ft Gio Pika ) Beat by Fatcatbeats ⚠️DEMO",
+        "artist": "Vadym Kaptar",
+        "duration": 188,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2383824633/e01b866d-6c21-444c-8787-59e8d39ce0fc/stream/hls?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-KVtDZ5m4ta37wMcZ-kyrMyg-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_299535382_12",
+        "title": "wynter gordon - dirty talk(izzamuzzic remix)",
+        "artist": "Izzamuzzic",
+        "duration": 309,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:299535382/ccdae9ab-12f8-470a-9486-aedbe5e73588/stream/hls?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-000200039209-io99sj-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_2417449011_11",
+        "title": "Metro Pro ft Гио Пика & Cypress Hill (2026 mix ) ⚠️DEMO",
+        "artist": "Vadym Kaptar",
+        "duration": 317,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2417449011/4c8fea1c-08ab-4954-8d29-c87604d0dc72/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-BoUzevsCydHWbODz-GNRLQw-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_856272583_39",
+        "title": "Ramil' - cияй(karmv_rmx)",
+        "artist": "karmv music",
+        "duration": 146,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:856272583/0232ae26-77bf-4eec-a69c-c67b11fe213e/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-B9BYOsSBxq6QjMaL-jW2nbQ-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_803068054_23",
+        "title": "Kippage - Arriba (karmv remix)",
+        "artist": "karmv music",
+        "duration": 142,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:803068054/41969c8e-e0f8-4df4-9d98-3b18a4f1dce2/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-BSlNv86dfWvMDm2v-lTIobg-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_2120775135_3",
+        "title": "❤️_🔥 OKS - Роман (KARMV REMIX) І про нас Я напишу красивий роман - KARMV MUSIC BEST REMIXES.mp3",
+        "artist": "Otaku02",
+        "duration": 235,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2120775135/7e8ee97f-2537-4974-be3f-fb4fbfb77de6/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://a1.sndcdn.com/images/default_avatar_large.png",
+        "isLiked": true
+      },
+      {
+        "id": "sc_856121731_33",
+        "title": "Ганвест - Никотин(karmv rmx)",
+        "artist": "karmv music",
+        "duration": 192,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:856121731/2bbeb1eb-6e2a-45db-90e3-bd00a0df5048/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-cArASyTCII231may-Du6lQA-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_1401150112_40",
+        "title": "Argy & Goom Gum - Pantheon (Extended)",
+        "artist": "Afterlife",
+        "duration": 382,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1401150112/4db75921-be3f-48b5-9725-7798c6efddf2/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-OJwD73JHodgmGYeW-GuHCFA-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_1539185947_22",
+        "title": "Буйно голова 5",
+        "artist": "Гио Пика",
+        "duration": 133,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1539185947/0d063c15-64c6-4066-a6d2-211efd96a96b/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-ghtlyBUZQseIPDS3-vN7LbA-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_1800811399_8",
+        "title": "G - Phenom - Bass Rapture [ Car Music & G-House Music]",
+        "artist": "JHaps Records",
+        "duration": 196,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1800811399/5edde202-18e2-4d8a-a537-e93b5330d46f/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-XRu5KBRW4GcgSz6f-fryDVQ-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_554100495_34",
+        "title": "KVPV - Back to Basics",
+        "artist": "Big Mamas House Records",
+        "duration": 212,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:554100495/47fb5673-a3e8-46a0-a4d9-be6008acf436/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-000467255652-4q8mrv-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_1546912369_0",
+        "title": "NILETTO, Олег Майами, Леша Свик - Не вспоминай",
+        "artist": "NILETTO",
+        "duration": 173,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1546912369/109f1569-1d3b-42bd-954f-f4b3e7f1b2d6/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-PVwMtM9RLInIEOiQ-AiObkg-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_1326372172_3",
+        "title": "ChipaChip - Это Рэп Всё",
+        "artist": "𝚁𝚊𝚒𝚖𝚊",
+        "duration": 180,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1326372172/ce4d4200-d560-4282-9201-fd147d8b1b5a/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-LzJbdpvie7wrrkEp-q0IX4Q-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_1493475928_3",
+        "title": "DVATIPA - не верь этим псам - чипачип ( slow bass ).mp3",
+        "artist": "|DVATIPA",
+        "duration": 224,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1493475928/536caaa3-862a-4e0c-bb3c-41e9d88e162d/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/avatars-cT8e0XMoX6f75Jyb-S1kXNg-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_878169751_2",
+        "title": "Сине - Красные Огни",
+        "artist": "dj Oreshka",
+        "duration": 165,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:878169751/2d276c82-b3d3-4555-aeab-acdf709dd41c/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-7f5EO8lTMCKa93Du-24ITLw-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_2287725509_0",
+        "title": "Альберт Назранов - Одному (Acoustic)",
+        "artist": "goyd.",
+        "duration": 89,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2287725509/060e5486-ed69-4935-a47c-0e00b549a209/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-3yFe8paQNhz3cuLy-nyPQFw-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_1403628709_0",
+        "title": "Не умеешь, не люби (MACAN, HammAli & Navai)",
+        "artist": "HammAli & Navai",
+        "duration": 252,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1403628709/3044db6b-dc74-4aec-9d7d-8d1748a37c15/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-l8P2KsQz1RH3CVmQ-ciMDFQ-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_395976708_0",
+        "title": "ЕА7 - А Бошки Дымятся",
+        "artist": "DennisDK2",
+        "duration": 150,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:395976708/470b2397-c85a-4ecf-85c9-d6ae5cfd660d/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/avatars-000396106974-t2qeob-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_2398305816_0",
+        "title": "Сияй (при уч. Баста)",
+        "artist": "Ramil'",
+        "duration": 194,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2398305816/1057d372-7c9d-41fc-a7fd-09e5f75305f7/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-fThR6ttsuNRUaWYL-qkMszA-t500x500.jpg",
+        "isLiked": true
+      }
+    ],
+    "dislikedTracks": [
+      {
+        "id": "hitmoz_80595099",
+        "title": "На самом краю",
+        "artist": "ChipaChip, T1One, Та сторона, N1ckzy"
+      },
+      {
+        "id": "hitmoz_75856149",
+        "title": "24K",
+        "artist": "blienty, Kvsh, DUT2"
+      },
+      {
+        "id": "hitmoz_79619836",
+        "title": "Sorri, Sou Rei (KVSH Remix)",
+        "artist": "KVSH"
+      },
+      {
+        "id": "hitmoz_81446096",
+        "title": "Честный Расклад",
+        "artist": "Kraiven"
+      },
+      {
+        "id": "hitmoz_60177862",
+        "title": "Если не пьяный (Live)",
+        "artist": "Мари Краймбрери и Леша Свик",
+        "audioUrl": "/api/stream?streamUrl=https%3A%2F%2Fruz.hitmoz.org%2Fget%2Fmusic%2F20190629%2FMari_Krajjmbreri_i_Lesha_Svik_-_Esli_ne_pyanyjj_Live_60177862.mp3&cookie=sid%3D3558dd2eb055a0898e30bc58cb66a67c",
+        "coverUrl": "https://statcore.hitmcdn.com/static/images/no-cover-150.jpg",
+        "dislikedAt": 1794211275829
+      },
+      {
+        "id": "hitmoz_80704589",
+        "title": "А ты целуешь другого",
+        "artist": "Дима Карташов, Женя Mad"
+      },
+      {
+        "id": "hitmoz_79394354",
+        "title": "Пой, душа",
+        "artist": "IVAN VALEEV, ALEKS ATAMAN, FINIK",
+        "audioUrl": "/api/stream?streamUrl=https%3A%2F%2Fruz.hitmoz.org%2Fget%2Fmusic%2F20250811%2FIVAN_VALEEV_ALEKS_ATAMAN_FINIK_-_Pojj_dusha_79394354.mp3&cookie=sid%3De071a5054c6adad33c2e8ec6572c1a28",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/b18/f8e/156612.jpg",
+        "dislikedAt": 1794138774279
+      },
+      {
+        "id": "hitmoz_81597908",
+        "title": "Помни меня",
+        "artist": "ZippO, GUT1K, Коляныч",
+        "audioUrl": "/api/stream?streamUrl=https%3A%2F%2Fruz.hitmoz.org%2Fget%2Fmusic%2F20260601%2FZippO_GUT1K_Kolyanych_-_Pomni_menya_81597908.mp3&cookie=sid%3D8fbeb77bf251632fd9e18226ff9d433a",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/dae/5d5/1165004.jpg",
+        "dislikedAt": 1794138704766
+      },
+      {
+        "id": "hitmoz_50022472",
+        "title": "The 3 Stages of Man, I. Triphon: III. Dramma",
+        "artist": "Marco Simonacci",
+        "audioUrl": "/api/stream?streamUrl=https%3A%2F%2Fruz.hitmoz.org%2Fget%2Fmusic%2F20171027%2FMarco_Simonacci_-_The_3_Stages_of_Man_I_Triphon_III_Dramma_50022472.mp3&cookie=sid%3D13ae2dac78d11aa5bc7818785953928d",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/7e1/565/260389.jpg?v=2",
+        "dislikedAt": 1794114453053
+      },
+      {
+        "id": "hitmoz_79461975",
+        "title": "Самолёт",
+        "artist": "Xassa, BODIEV",
+        "audioUrl": "/api/stream?streamUrl=https%3A%2F%2Fruz.hitmoz.org%2Fget%2Fmusic%2F20250816%2FXassa_BODIEV_-_Samoljot_79461975.mp3&cookie=sid%3Dd901f8c3b846f39d6bef132fcd7054fb",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/678/27b/193708.jpg",
+        "dislikedAt": 1794114723601
+      },
+      {
+        "id": "hitmoz_48304895",
+        "title": "10 лет спустя",
+        "artist": "Bahh Tee",
+        "audioUrl": "/api/stream?streamUrl=https%3A%2F%2Fruz.hitmoz.org%2Fget%2Fmusic%2F20170906%2FBahh_Tee_-_10_let_spustya_48304895.mp3&cookie=sid%3Df0e7d4747498f5597d556d109f5ea4d7",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/c3c/59e/488.jpg?v=2",
+        "dislikedAt": 1794569579432
+      },
+      {
+        "id": "hitmoz_80230224",
+        "title": "Меломан",
+        "artist": "DASHI, ЗОМБ",
+        "audioUrl": "/api/stream?streamUrl=https%3A%2F%2Fruz.hitmoz.org%2Fget%2Fmusic%2F20251114%2FDASHI_ZOMB_-_Meloman_80230224.mp3&cookie=sid%3Dee5a367bbf640675baa0fd1a43e20dc6",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/d9a/077/1402737.jpg",
+        "dislikedAt": 1795005451979
+      },
+      {
+        "id": "hitmoz_48686948",
+        "title": "Лабиринты",
+        "artist": "Kavabanga & Depo & Kolibri",
+        "audioUrl": "/api/stream?streamUrl=https%3A%2F%2Fruz.hitmoz.org%2Fget%2Fmusic%2F20170918%2FKavabanga_Depo_Kolibri_-_Labirinty_48686948.mp3&cookie=sid%3D1852cf8274449535e329332d8ab702ab",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/0d5/7b9/72336.jpg?v=2",
+        "dislikedAt": 1795005569725
+      },
+      {
+        "id": "hitmoz_78614750",
+        "title": "Rastafari",
+        "artist": "Hedonerap, Santiz"
+      },
+      {
+        "id": "hitmoz_60723382",
+        "title": "Парень твой с другой,парень твой убок",
+        "artist": "Женя Mad feat. Katy Tu"
+      }
+    ],
+    "playlists": [],
+    "friends": [],
+    "incomingRequests": [],
+    "outgoingRequests": [],
+    "updatedAt": 1795750426718,
+    "historyTracks": [
+      {
+        "id": "hitmoz_81188563",
+        "title": "Базальт",
+        "artist": "Полумягкие, Казян, ChipaChip",
+        "duration": 251,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20260401/Polumyagkie_Kazyan_ChipaChip_-_Bazalt_81188563.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/041/022/1651782.jpg"
+      },
+      {
+        "id": "hitmoz_79326918",
+        "title": "Состояние аффекта",
+        "artist": "MACAN, YASMI",
+        "duration": 126,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20250722/MACAN_YASMI_-_Sostoyanie_affekta_79326918.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/c7f/e28/899073.jpg?v=2"
+      },
+      {
+        "id": "sc_386896862_2",
+        "title": "E11MUSIC - Kippage - Arriba",
+        "artist": "E11MUSIC",
+        "duration": 207,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:386896862/9629f657-0c6c-43d7-9d9b-7def907fcaed/stream/hls?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-000288567314-ffn5t0-t500x500.jpg",
+        "isLiked": true,
+        "album": "Моя Волна"
+      },
+      {
+        "id": "hitmoz_79442511",
+        "title": "Самый пьяный округ в мире",
+        "artist": "Macan",
+        "album": "Моя Волна",
+        "duration": 127,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20250815/Macan_-_Samyjj_pyanyjj_okrug_v_mire_79442511.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/4fa/758/160429.jpg",
+        "isLiked": false,
+        "_score": 3
+      },
+      {
+        "id": "hitmoz_73418457",
+        "title": "Молодость",
+        "artist": "Адимайк",
+        "album": "Моя Волна",
+        "duration": 174,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20211203/Adimajjk_-_Molodost_73418457.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/static/images/no-cover-150.jpg",
+        "isLiked": false,
+        "_score": 3
+      },
+      {
+        "id": "hitmoz_70623946",
+        "title": "Сердца вор (feat. Puma)",
+        "artist": "Адимайк",
+        "album": "Моя Волна",
+        "duration": 189,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20200817/Adimajjk_-_Serdca_vor_feat_Puma_70623946.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/static/images/no-cover-150.jpg",
+        "isLiked": false,
+        "_score": 3
+      },
+      {
+        "id": "zaycev_24639771",
+        "title": "Перформанс",
+        "artist": "ChipaChip",
+        "album": "Моя Волна",
+        "duration": 196,
+        "audioUrl": "zaycev://d43bde668c774e0b?id=24639771&q=ChipaChip%20%D0%9F%D0%B5%D1%80%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D0%BD%D1%81",
+        "coverUrl": "https://cdnimg.zaycev.net/commonImage/album/303551/738_square100.jpg",
+        "isLiked": false,
+        "_score": 3
+      },
+      {
+        "id": "hitmoz_75124583",
+        "title": "С другой планеты",
+        "artist": "IVAN VALEEV",
+        "album": "Моя Волна",
+        "duration": 165,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20221124/IVAN_VALEEV_-_S_drugojj_planety_75124583.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/5f0/4a7/750755.jpg?v=2",
+        "isLiked": false,
+        "_score": 21
+      },
+      {
+        "id": "hitmoz_81265448",
+        "title": "In My Mind (Pascal Junior VIP Remix)",
+        "artist": "PASCAL",
+        "album": "Моя Волна",
+        "duration": 206,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20260412/PASCAL_-_In_My_Mind_Pascal_Junior_VIP_Remix_81265448.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/6f3/689/894471.jpg",
+        "isLiked": false,
+        "_score": 24
+      },
+      {
+        "id": "zaycev_24878610",
+        "title": "Novella",
+        "artist": "IVAN VALEEV",
+        "duration": 210,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20180409/Ivan_Valeev_-_Novella_55188276.mp3",
+        "coverUrl": "https://cdnimg.zaycev.net/commonImage/album/track/115036/square100.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_79391983",
+        "title": "Сумерки",
+        "artist": "Bahh Tee",
+        "duration": 219,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20250811/Bahh_Tee_-_Sumerki_79391983.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/c10/8ed/302507.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_67497833",
+        "title": "Молодой",
+        "artist": "Ivan Valeev",
+        "duration": 242,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20191203/Ivan_Valeev_-_Molodojj_67497833.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/f20/416/587528.jpg?v=2",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_80319917",
+        "title": "Капитан",
+        "artist": "Xassa",
+        "duration": 203,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20251126/Xassa_-_Kapitan_80319917.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/1db/7c0/465147.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_73003803",
+        "title": "Туман",
+        "artist": "RAIKAHO",
+        "duration": 199,
+        "audioUrl": "https://rus.hitmotop.com/get/music/20210617/RAIKAHO_-_Tuman_73003803.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/939/648/667111.jpg?v=2",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_74049997",
+        "title": "MP3",
+        "artist": "Ramil', MACAN",
+        "duration": 148,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20220415/Ramil_MACAN_-_MP3_74049997.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/5a4/6f9/718606.jpg?v=2",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_73176546",
+        "title": "Это рэп всё",
+        "artist": "ChipaChip, Vnuk",
+        "duration": 181,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20210929/ChipaChip_Vnuk_-_JEto_rjep_vsjo_73176546.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/eae/59b/687195.jpg?v=2",
+        "isLiked": true
+      },
+      {
+        "id": "sc_838326709_21",
+        "title": "The Limba & Andro - Х. О.(karmv rmx)",
+        "artist": "karmv music",
+        "duration": 141,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:838326709/493390f7-4e56-4629-a093-0267115c1ff4/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-UQZsJIoWBxKyWbZE-Lg8Zog-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_80754527",
+        "title": "Забывай",
+        "artist": "Адимайк, Vikta, Berezhnyi",
+        "duration": 165,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20260201/Adimajjk_Vikta_Berezhnyi_-_Zabyvajj_80754527.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/59c/d7a/1536342.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "zaycev_25020888",
+        "title": "Айбала (DJ Tarantino, DJ Dyxanin Remix)",
+        "artist": "Ramil', Ханза",
+        "duration": 236,
+        "audioUrl": "zaycev://d038dc6e8f75470a?id=25020888&q=",
+        "coverUrl": "https://cdnimg.zaycev.net/commonImage/album/379166/947_square100.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_70216573",
+        "title": "Револьвер",
+        "artist": "Rompasso, RSAC",
+        "duration": 167,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20200711/Rompasso_RSAC_-_Revolver_70216573.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/258/1cc/615083.jpg?v=2",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_79429902",
+        "title": "Shootout",
+        "artist": "Izzamuzzic, Julien Marchal",
+        "duration": 295,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20250814/Izzamuzzic_Julien_Marchal_-_Shootout_79429902.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/f18/bb9/1225040.jpg"
+      },
+      {
+        "id": "hitmoz_81194590",
+        "title": "KVPV DOLLARS (Slowed + club mix)",
+        "artist": "WAVYWORK",
+        "duration": 225,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20260402/WAVYWORK_-_KVPV_DOLLARS_Slowed_club_mix_81194590.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/df2/028/856122.jpg"
+      },
+      {
+        "id": "hitmoz_74615975",
+        "title": "Перезаряжая",
+        "artist": "SDW, Karmv",
+        "duration": 116,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20220722/SDW_Karmv_-_Perezaryazhaya_74615975.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/8c8/b01/732089.jpg?v=2"
+      },
+      {
+        "id": "hitmoz_82761475",
+        "title": "Soledad",
+        "artist": "TRITICUM",
+        "duration": 153,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20261115/TRITICUM_-_Soledad_82761475.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/282/63a/2354217.jpg"
+      },
+      {
+        "id": "hitmoz_80505483",
+        "title": "Фары-туманы (Izzamuzzic Remix)",
+        "artist": "HammAli & Navai",
+        "duration": 288,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20251220/HammAli_Navai_-_ary-tumany_Izzamuzzic_Remix_80505483.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/a2a/fc4/544032.jpg"
+      },
+      {
+        "id": "hitmoz_64373014",
+        "title": "Hymn For The Weekend",
+        "artist": "Izzamuzzic, Jemma Johnson",
+        "duration": 269,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20190521/Izzamuzzic_Jemma_Johnson_-_Hymn_For_The_Weekend_64373014.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/e55/18d/531882.jpg?v=2"
+      },
+      {
+        "id": "hitmoz_73314798",
+        "title": "Убей меня",
+        "artist": "Rompasso, Ramil'",
+        "album": "Hitmo Music",
+        "duration": 160,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20211113/Rompasso_Ramil_-_Ubejj_menya_73314798.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/5ac/840/694032.jpg?v=2",
+        "isLiked": false
+      },
+      {
+        "id": "hitmoz_72998832",
+        "title": "Make My Mind Go",
+        "artist": "Martin Jensen, Rompasso, FAULHABER, Jonasu",
+        "album": "Hitmo Music",
+        "duration": 151,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20210611/Martin_Jensen_Rompasso_FAULHABER_Jonasu_-_Make_My_Mind_Go_72998832.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/73f/a4e/666452.jpg?v=2",
+        "isLiked": false
+      },
+      {
+        "id": "hitmoz_73214474",
+        "title": "I Can Take You Home",
+        "artist": "Rompasso, Trinidad Cardona",
+        "album": "Hitmo Music",
+        "duration": 162,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20211024/Rompasso_Trinidad_Cardona_-_I_Can_Take_You_Home_73214474.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/c56/4fe/691047.jpg?v=2",
+        "isLiked": false
+      },
+      {
+        "id": "zaycev_24940955",
+        "title": "Кисло (Karmv remix)",
+        "artist": "Johnyboy",
+        "album": "Zaycev Music",
+        "duration": 121,
+        "audioUrl": "zaycev://d63ed26e837d4e0b?id=24940955&q=Johnyboy%20%D0%9A%D0%B8%D1%81%D0%BB%D0%BE%20(Karmv%20remix)",
+        "coverUrl": "https://cdnimg.zaycev.net/commonImage/album/180093/773_square100.jpg",
+        "isLiked": false
+      },
+      {
+        "id": "hitmoz_67147409",
+        "title": "Kamikaze",
+        "artist": "Rompasso",
+        "album": "Моя Волна",
+        "duration": 196,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20191102/Rompasso_-_Kamikaze_67147409.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/18b/2e2/586489.jpg?v=2",
+        "isLiked": false,
+        "_score": 3
+      },
+      {
+        "id": "hitmoz_72976671",
+        "title": "Tesla",
+        "artist": "Rompasso",
+        "album": "Моя Волна",
+        "duration": 147,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20210522/Rompasso_-_Tesla_72976671.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/01a/12e/663661.jpg?v=2",
+        "isLiked": false,
+        "_score": 3
+      },
+      {
+        "id": "sc_856121731_33",
+        "title": "Ганвест - Никотин(karmv rmx)",
+        "artist": "karmv music",
+        "duration": 192,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:856121731/2bbeb1eb-6e2a-45db-90e3-bd00a0df5048/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-cArASyTCII231may-Du6lQA-t500x500.jpg",
+        "isLiked": true,
+        "album": "Моя Волна"
+      },
+      {
+        "id": "hitmoz_53136664",
+        "title": "Огоньки",
+        "artist": "ChipaChip",
+        "album": "Моя Волна",
+        "duration": 181,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20180126/ChipaChip_-_Ogonki_53136664.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/387/336/297255.jpg?v=2",
+        "isLiked": false,
+        "_score": 3
+      },
+      {
+        "id": "hitmoz_82497663",
+        "title": "10 поводов",
+        "artist": "ChipaChip",
+        "album": "Моя Волна",
+        "duration": 153,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20261011/ChipaChip_-_10_povodov_82497663.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/faf/26c/2225210.jpg",
+        "isLiked": false,
+        "_score": 3
+      },
+      {
+        "id": "hitmoz_64320409",
+        "title": "Принцип Парето",
+        "artist": "ChipaChip",
+        "album": "Моя Волна",
+        "duration": 154,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20190519/ChipaChip_-_Princip_Pareto_64320409.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/63f/437/530515.jpg?v=2",
+        "isLiked": false,
+        "_score": 3
+      },
+      {
+        "id": "sc_1493475928_3",
+        "title": "DVATIPA - не верь этим псам - чипачип ( slow bass ).mp3",
+        "artist": "|DVATIPA",
+        "duration": 224,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1493475928/536caaa3-862a-4e0c-bb3c-41e9d88e162d/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/avatars-cT8e0XMoX6f75Jyb-S1kXNg-t500x500.jpg"
+      },
+      {
+        "id": "sc_1326372172_3",
+        "title": "ChipaChip - Это Рэп Всё",
+        "artist": "𝚁𝚊𝚒𝚖𝚊",
+        "duration": 180,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1326372172/ce4d4200-d560-4282-9201-fd147d8b1b5a/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-LzJbdpvie7wrrkEp-q0IX4Q-t500x500.jpg"
+      },
+      {
+        "id": "sc_1546912369_0",
+        "title": "NILETTO, Олег Майами, Леша Свик - Не вспоминай",
+        "artist": "NILETTO",
+        "duration": 173,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1546912369/109f1569-1d3b-42bd-954f-f4b3e7f1b2d6/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-PVwMtM9RLInIEOiQ-AiObkg-t500x500.jpg"
+      },
+      {
+        "id": "sc_554100495_34",
+        "title": "KVPV - Back to Basics",
+        "artist": "Big Mamas House Records",
+        "duration": 212,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:554100495/47fb5673-a3e8-46a0-a4d9-be6008acf436/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-000467255652-4q8mrv-t500x500.jpg"
+      },
+      {
+        "id": "sc_878169751_2",
+        "title": "Сине - Красные О��ни",
+        "artist": "dj Oreshka",
+        "duration": 165,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:878169751/2d276c82-b3d3-4555-aeab-acdf709dd41c/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-7f5EO8lTMCKa93Du-24ITLw-t500x500.jpg"
+      },
+      {
+        "id": "hitmoz_70109410",
+        "title": "Приезжай",
+        "artist": "M()eSTRo",
+        "duration": 185,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20200701/MeSTRo_-_Priezzhajj_70109410.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/covers/a/eed/ad0/613916.jpg?v=2"
+      },
+      {
+        "id": "zaycev_25001153",
+        "title": "Пробежка",
+        "artist": "Xassa",
+        "album": "Zaycev Music",
+        "duration": 173,
+        "audioUrl": "zaycev://d03fd86d8b75470a?id=25001153&q=",
+        "coverUrl": "https://cdnimg.zaycev.net/commonImage/album/354389/394_square100.jpg",
+        "isLiked": true,
+        "_score": 3
+      },
+      {
+        "id": "sc_2287725509_0",
+        "title": "Альберт Назранов - Одному (Acoustic)",
+        "artist": "goyd.",
+        "duration": 89,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2287725509/060e5486-ed69-4935-a47c-0e00b549a209/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-3yFe8paQNhz3cuLy-nyPQFw-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_395976708_0",
+        "title": "ЕА7 - А Бошки Дымятся",
+        "artist": "DennisDK2",
+        "duration": 150,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:395976708/470b2397-c85a-4ecf-85c9-d6ae5cfd660d/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/avatars-000396106974-t2qeob-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_1403628709_0",
+        "title": "Не умеешь, не люби (MACAN, HammAli & Navai)",
+        "artist": "HammAli & Navai",
+        "duration": 252,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:1403628709/3044db6b-dc74-4aec-9d7d-8d1748a37c15/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-l8P2KsQz1RH3CVmQ-ciMDFQ-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "sc_2398305816_0",
+        "title": "Сияй (при уч. Баста)",
+        "artist": "Ramil'",
+        "duration": 194,
+        "audioUrl": "https://api-v2.soundcloud.com/media/soundcloud:tracks:2398305816/1057d372-7c9d-41fc-a7fd-09e5f75305f7/stream/progressive?client_id=vI5BsvpTIlavDLl7RDbbcFAPg8kls8Bg",
+        "coverUrl": "https://i1.sndcdn.com/artworks-fThR6ttsuNRUaWYL-qkMszA-t500x500.jpg",
+        "isLiked": true
+      },
+      {
+        "id": "hitmoz_81425932",
+        "title": "Гадина",
+        "artist": "ChipaChip",
+        "album": "Hitmo Music",
+        "duration": 182,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20260507/ChipaChip_-_Gadina_81425932.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/762/af5/1717949.jpg",
+        "isLiked": true,
+        "_score": 61
+      },
+      {
+        "id": "hitmoz_79668602",
+        "title": "In Da Club (Whethan Remix)",
+        "artist": "50 Cent",
+        "album": "Hitmo Music",
+        "duration": 155,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20250905/50_Cent_-_In_Da_Club_Whethan_Remix_79668602.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/static/images/no-cover-150.jpg",
+        "isLiked": true,
+        "_score": 33
+      },
+      {
+        "id": "hitmoz_67761666",
+        "title": "Забывай (feat. Vikta)",
+        "artist": "Адимайк",
+        "album": "Hitmo Music",
+        "duration": 198,
+        "audioUrl": "https://ruz.hitmoz.org/get/music/20191227/Adimajjk_-_Zabyvajj_feat_Vikta_67761666.mp3",
+        "coverUrl": "https://statcore.hitmcdn.com/static/images/no-cover-150.jpg",
+        "isLiked": false,
+        "_score": 9
+      }
+    ],
+    "lastPlayedSession": {
+      "track": {
+        "id": "hitmoz_81188563",
+        "title": "Базальт",
+        "artist": "Полумягкие, Казян, ChipaChip",
+        "duration": 251,
+        "audioUrl": "/api/stream?streamUrl=https%3A%2F%2Fruz.hitmoz.org%2Fget%2Fmusic%2F20260401%2FPolumyagkie_Kazyan_ChipaChip_-_Bazalt_81188563.mp3&cookie=sid%3Dd3b49140bbfc035b73da548b0f23d08a",
+        "coverUrl": "https://statcore.hitmcdn.com/cover/041/022/1651782.jpg"
+      },
+      "currentTime": 0,
+      "updatedAt": 1795750437135
+    }
+  }
+}

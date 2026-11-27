@@ -1,0 +1,32 @@
+{
+  "name": "MuzOne — Музыка без цензуры",
+  "short_name": "MuzOne",
+  "description": "Автономный музыкальный плеер без цензуры с новинками, чартами и Моей Волной",
+  "start_url": "/muzone/",
+  "scope": "/muzone/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#04050A",
+  "theme_color": "#04050A",
+  "categories": ["music", "entertainment"],
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo-header.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

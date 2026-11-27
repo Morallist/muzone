@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.muzone.music",
+        "sha256_cert_fingerprints": ["14:FD:41:D2:EC:E6:9A:06:42:15:30:45:7A:7C:91:F1:94:5B:90:E0:B8:EC:22:E3:B4:1D:4B:0F:9E:BE:67:FC"]
+      }
+    }]
