@@ -3,12 +3,12 @@ dist/
 .vercel/
 .wrangler/
 functions/
+backend/
+artifacts/
 wrangler.toml
 scripts/
 *.ps1
-*.js
-!postcss.config.js
-!tailwind.config.js
+*.cjs
 android/.gradle/
 android/build/
 android/app/build/
@@ -16,3 +16,7 @@ android/capacitor-cordova-android-plugins/build/
 android/local.properties
 *.log
 user_6745727305_backup.json
+!postcss.config.js
+!tailwind.config.js
+!public/sw.js
+!yandex-proxy/index.js
